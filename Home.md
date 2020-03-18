@@ -16,8 +16,10 @@ or
 * Digislider 12 volt power 8 x AA battery holder case with 2.1mm x 5.5mm DC Plug and On/Off Switch 12V | for CCTV, DIY, Arduinos, motors, solenoids, LED strips (1 pack)  ( https://www.amazon.co.uk/gp/product/B07YV4KV5Z/ref=ppx_yo_dt_b_asin_title_o02_s01?ie=UTF8&psc=1 )
 * Duracell Plus AA Alkaline Batteries, 1.5 V, LR06 MX1500, Pack of 12  ( https://www.amazon.co.uk/gp/product/B005EJFLJC/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1 )
 
-You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino
-
 (not yet tested how long the battery version works for - so always have spare batteries to hand. )
 
-For the timer, the digits are around £17 each plus 2 driver boards £7 each , Arduino £20,  the keypad I got as part of another kit so not sure how much for that, plus a power supply £8 and a few wires.  I found a Sparkfun Large Digit Driver Hookup guide for the instructions.
+You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino, e.g. 6 short (e.g. 10cm) female to female for the 2 driver connections, but longer 6 (e.g. 20cm or more) x male to female for the Arduino to driver connection, and 3 x longer male to female for the keypad to Arduino.   A USB micro cable to upload the software to the Arduino.  
+
+The large digits are connected to the Arduino as per the Sparkfun hookup guide.
+The keypad is connected to GND, 3.3V and Analog A0 on the Arduino.  (You may need to experiment with the values for the readings on the buttons to see what works best within the software. )  I've set mine up for the 2 red buttons to start/reset, and the 3 blue buttons to stop the timer.
+
