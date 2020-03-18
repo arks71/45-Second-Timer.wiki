@@ -1,6 +1,8 @@
 # Welcome to the 45-Second-Timer wiki!
 
-This project is for a standalone 45 second timer for Roller Hockey that can be operated by a third referee from the timekeepers desk.
+This project is for a standalone 45 second timer for Roller Hockey that can be operated by a third referee from the timekeepers desk.  
+
+A sample video of it in operation is here - https://1drv.ms/v/s!Aoxv74PiAmMWhJ4_sx-qb7Fwz8Z_ew   (apologies for the poor lighting but my phone couldn't cope with the brightness of the digits ) 
 
 It's derived from the Sparkfun Large Digit Driver guide ( https://learn.sparkfun.com/tutorials/large-digit-driver-hookup-guide/all ).  You'll need to be able to solder the large digit drivers to the 7 segment displays - but if I was capable of doing that - it can't be that hard.
 
@@ -23,3 +25,4 @@ You'll also need various jumper wires to connect the large digits drivers togeth
 The large digits are connected to the Arduino as per the Sparkfun hookup guide.
 The keypad is connected to GND, 3.3V and Analog A0 on the Arduino.  (You may need to experiment with the values for the readings on the buttons to see what works best within the software. )  I've set mine up for the 2 red buttons to start/reset, and the 3 blue buttons to stop the timer.
 
+In terms of mounting the digits, I'm thinking of designing a case shoe-box style with the numbers on the outside and the Arduino/buttons/power supply on the inside but if anyone has skills to design anything better let me know.  I'm also looking at creating a 2nd Arduino that can communicate wirelessly so that the digits can be placed elsewhere than the timekeepers desk - but they'll need to be secure from flying hockey balls.
