@@ -20,7 +20,7 @@ or
 
 (not yet tested how long the battery version works for - so always have spare batteries to hand. )
 
-You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino, e.g. 6 short (e.g. 10cm) female to female for the 2 driver connections, but longer 6 (e.g. 20cm or more) x male to female for the Arduino to driver connection, and 3 x longer male to female for the keypad to Arduino.   A USB micro cable to upload the software to the Arduino.  
+You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino, e.g. 6 short (e.g. 10cm) female to female for the 2 driver connections, but 6 longer (e.g. 20cm or more) x male to female for the Arduino to driver connection, and 3 x longer male to female for the keypad to Arduino.   A USB micro cable to upload the software to the Arduino.  
 
 The large digits are connected to the Arduino as per the Sparkfun hookup guide.
 The keypad is connected to GND, 3.3V and Analog A0 on the Arduino.  (You may need to experiment with the values for the readings on the buttons to see what works best within the software. )  I've set mine up for the 2 red buttons to start/reset, and the 3 blue buttons to stop the timer.
