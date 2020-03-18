@@ -1,0 +1,23 @@
+# Welcome to the 45-Second-Timer wiki!
+
+This project is for a standalone 45 second timer for Roller Hockey that can be operated by a third referee from the timekeepers desk.
+
+It's derived from the Sparkfun Large Digit Driver guide ( https://learn.sparkfun.com/tutorials/large-digit-driver-hookup-guide/all ).  You'll need to be able to solder the large digit drivers to the 7 segment displays - but if I was capable of doing that - it can't be that hard.
+
+The parts used are:
+* 2 x 7-Segment Display - 6" (Red) (COM-08530) ( https://coolcomponents.co.uk/products/7-segment-display-6-5-red?_pos=5&_sid=1bd4184d7&_ss=r )
+* 2 x SparkFun Large Digit Driver (WIG-13279)  ( https://coolcomponents.co.uk/products/sparkfun-large-digit-driver?_pos=1&_sid=1b855da1f&_ss=r )
+* RedBoard Qwiic (DEV-15123) ( https://coolcomponents.co.uk/products/redboard-qwiic?_pos=1&_sid=f8780737b&_ss=r )
+* Octopus ADKeypad ( https://uk.pi-supply.com/products/octopus-adkeypad )
+
+Depending on how it will be powered
+* Mains Power Supply ( https://coolcomponents.co.uk/products/pro-elec-12v-3a-barrel-jack-power-supply?_pos=1&_sid=c171ed039&_ss=r )
+or
+* Digislider 12 volt power 8 x AA battery holder case with 2.1mm x 5.5mm DC Plug and On/Off Switch 12V | for CCTV, DIY, Arduinos, motors, solenoids, LED strips (1 pack)  ( https://www.amazon.co.uk/gp/product/B07YV4KV5Z/ref=ppx_yo_dt_b_asin_title_o02_s01?ie=UTF8&psc=1 )
+* Duracell Plus AA Alkaline Batteries, 1.5 V, LR06 MX1500, Pack of 12  ( https://www.amazon.co.uk/gp/product/B005EJFLJC/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1 )
+
+You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino
+
+(not yet tested how long the battery version works for - so always have spare batteries to hand. )
+
+For the timer, the digits are around £17 each plus 2 driver boards £7 each , Arduino £20,  the keypad I got as part of another kit so not sure how much for that, plus a power supply £8 and a few wires.  I found a Sparkfun Large Digit Driver Hookup guide for the instructions.
