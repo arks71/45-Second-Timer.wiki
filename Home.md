@@ -6,6 +6,8 @@ A sample video of it in operation is here - https://1drv.ms/v/s!Aoxv74PiAmMWhJ4_
 
 It's derived from the Sparkfun Large Digit Driver guide ( https://learn.sparkfun.com/tutorials/large-digit-driver-hookup-guide/all ).  You'll need to be able to solder the large digit drivers to the 7 segment displays - but if I was capable of doing that - it can't be that hard.
 
+To upload the software to the Arduino, you'll need the Arduino IDE - see a guide on installing it here - https://learn.sparkfun.com/tutorials/installing-arduino-ide , and possibly also install drivers for your Arduino - the Redboard Qwiic drivers are here - https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers
+
 The parts used are:
 * 2 x 7-Segment Display - 6" (Red) (COM-08530) ( https://coolcomponents.co.uk/products/7-segment-display-6-5-red?_pos=5&_sid=1bd4184d7&_ss=r )
 * 2 x SparkFun Large Digit Driver (WIG-13279)  ( https://coolcomponents.co.uk/products/sparkfun-large-digit-driver?_pos=1&_sid=1b855da1f&_ss=r )
