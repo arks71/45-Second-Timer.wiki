@@ -2,7 +2,7 @@
 
 This project is for a standalone 45 second timer for Roller Hockey that can be operated by a third referee from the timekeepers desk.  
 
-A sample video of it in operation is here - https://1drv.ms/v/s!Aoxv74PiAmMWhJ4_sx-qb7Fwz8Z_ew   (apologies for the poor lighting but my phone couldn't cope with the brightness of the digits ) 
+A sample video of it in operation is here - https://github.com/arks71/45-Second-Timer/blob/master/VID_106061130_020545_822.mp4 .  This video is of the Wirelessly controlled v2 version.
 
 It's derived from the Sparkfun Large Digit Driver guide ( https://learn.sparkfun.com/tutorials/large-digit-driver-hookup-guide/all ).  You'll need to be able to solder the large digit drivers to the 7 segment displays - but if I was capable of doing that - it can't be that hard.
 
@@ -19,6 +19,15 @@ Depending on how it will be powered
 or
 * Digislider 12 volt power 8 x AA battery holder case with 2.1mm x 5.5mm DC Plug and On/Off Switch 12V | for CCTV, DIY, Arduinos, motors, solenoids, LED strips (1 pack)  ( https://www.amazon.co.uk/gp/product/B07YV4KV5Z/ref=ppx_yo_dt_b_asin_title_o02_s01?ie=UTF8&psc=1 )
 * Duracell Plus AA Alkaline Batteries, 1.5 V, LR06 MX1500, Pack of 12  ( https://www.amazon.co.uk/gp/product/B005EJFLJC/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1 )
+
+For the V2 Wireless version - you'll also need
+* A second RedBoard Qwiic (DEV-15123) ( https://coolcomponents.co.uk/products/redboard-qwiic?_pos=1&_sid=f8780737b&_ss=r )
+* 2 x NRF24L01+ 2.4GHz Wireless RF Transceiver Module ( a pack of 6 can be bought here - https://www.amazon.co.uk/gp/product/B07ZH2S5Y3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1 )
+
+For mounting on a case - 
+* Plastic Screws - e.g. https://www.amazon.co.uk/gp/product/B076FTBPL1/ref=ppx_yo_dt_b_asin_title_o00_s01?ie=UTF8&psc=1
+
+Plus worth having a digital multimeter to hand, a soldering kit, insulation tape, sample electronic bits and pieces for constructing your own buttons if needed (e.g. https://www.amazon.co.uk/gp/product/B0725WHWMM/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1 )
 
 (not yet tested how long the battery version works for - so always have spare batteries to hand. )
 
