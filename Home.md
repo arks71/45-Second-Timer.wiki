@@ -1,5 +1,7 @@
 # Welcome to the 45-Second-Timer wiki!
 
+![45 Second Timer - Shoebox mount](https://github.com/arks71/45-Second-Timer/blob/master/IMG_20200321_140601_005.jpg)
+
 This project is for a standalone 45 second timer for Roller Hockey that can be operated by a third referee from the timekeepers desk.  
 
 A sample video of it in operation is here - https://github.com/arks71/45-Second-Timer/blob/master/VID_106061130_020545_822.mp4 .  This video is of the Wirelessly controlled v2 version.
