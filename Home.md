@@ -42,3 +42,5 @@ For the wirelessly controlled version - I've made a temporary shoe-box mount wit
 A sample project for testing the wireless communications and includes a sample circuit for a digital button is here - https://create.arduino.cc/projecthub/muhammad-aqib/nrf24l01-interfacing-with-arduino-wireless-communication-0c13d4  .  (If you use the digital buttons for your project, then you'll need to create two of them.)
 
 I've now updated my 'Wearable' micro:bit version of the timer, so that it can be used to stop/start the timer via the micro:bit radio, using another micro:bit plugged into the receiver.  This way the nrf24l01 chips, 2nd Arduino etc are not required.  See the 'Wearable' project for more details.
+
+![Receiver with Microbit circuit diagram](https://github.com/arks71/45-Second-Timer/blob/master/LargeDigits%20with%20Microbit%20Serial%20Interface_bb.png)
