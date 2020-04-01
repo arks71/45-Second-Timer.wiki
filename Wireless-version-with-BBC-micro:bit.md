@@ -1,1 +1,1 @@
-TBD
+![Circuit Diagram](https://github.com/arks71/45-Second-Timer/blob/master/ReceiverWithMicrobit/LargeDigits%20with%20Microbit%20Serial%20Interface_bb.png)
