@@ -15,7 +15,7 @@ There are a number of variants depending on how you want to use the timer.
 * [Stand alone version using an analog button keypad](https://github.com/arks71/45-Second-Timer/wiki/Standalone-version-with-analog-buttons)
 * [Stand alone version using a digital button keypad](https://github.com/arks71/45-Second-Timer/wiki/Standalone-version-with-digital-buttons)
 * [Wireless version using an nrf24l01 chipset](https://github.com/arks71/45-Second-Timer/wiki/Wireless-version-with-nrf24l01-chipset)
-* Wireless version using a micro:bit for wireless comms
+* [Wireless version using a micro:bit for wireless comms](https://github.com/arks71/45-Second-Timer/wiki/Wireless-version-with-BBC-micro:bit)
 
 These are in the subfolders
 
