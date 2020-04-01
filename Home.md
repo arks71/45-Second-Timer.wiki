@@ -12,8 +12,8 @@ To upload the software to the Arduino, you'll need the Arduino IDE - see a guide
 
 There are a number of variants depending on how you want to use the timer.
 
-* Standard alone version using an analog button keypad
-* Standard alone version using a digital button keypad
+* [Stand alone version using an analog button keypad](https://github.com/arks71/45-Second-Timer/wiki/Standalone-version-with-analog-buttons)
+* Stand alone version using a digital button keypad
 * Wireless version using a nrf24l01 chipset
 * Wireless version using a micro:bit for wireless comms
 
