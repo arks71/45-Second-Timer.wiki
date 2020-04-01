@@ -1,3 +1,5 @@
+![Circuit Diagram](https://github.com/arks71/45-Second-Timer/blob/master/45SecondTimer-StandaloneDigital/LargeDigits%20standalone%20digital%20buttons_bb.png)
+
 The parts used are:
 * 2 x 7-Segment Display - 6" (Red) (COM-08530) ( https://coolcomponents.co.uk/products/7-segment-display-6-5-red?_pos=5&_sid=1bd4184d7&_ss=r )
 * 2 x SparkFun Large Digit Driver (WIG-13279) ( https://coolcomponents.co.uk/products/sparkfun-large-digit-driver?_pos=1&_sid=1b855da1f&_ss=r )
