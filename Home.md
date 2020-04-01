@@ -12,17 +12,17 @@ To upload the software to the Arduino, you'll need the Arduino IDE - see a guide
 
 There are a number of variants depending on how you want to use the timer.
 
-*     Standard alone version using an analog button keypad
-*     Standard alone version using a digital button keypad
-*     Wireless version using a nrf24l01 chipset
-*     Wireless version using a micro:bit for wireless comms
+* Standard alone version using an analog button keypad
+* Standard alone version using a digital button keypad
+* Wireless version using a nrf24l01 chipset
+* Wireless version using a micro:bit for wireless comms
 
 These are in the subfolders
 
-*     45SecondTimer-StandaloneAnalog
-*     45SecondTimer-StandaloneDigital
-*     ReceiverWithNRF24L01
-*     ReceiverWithMicrobit
+* 45SecondTimer-StandaloneAnalog
+* 45SecondTimer-StandaloneDigital
+* ReceiverWithNRF24L01
+* ReceiverWithMicrobit
 
 Corresponding circuit diagrams are now in the subfolders.
 
