@@ -1,1 +1,1 @@
-TBD
+![Circuit Diagram](https://github.com/arks71/45-Second-Timer/blob/master/ReceiverWithNRF24L01/LargeDigits%20with%20wireless%20nrf24l01_bb.png)
