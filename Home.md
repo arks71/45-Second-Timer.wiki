@@ -10,6 +10,24 @@ It's derived from the Sparkfun Large Digit Driver guide ( https://learn.sparkfun
 
 To upload the software to the Arduino, you'll need the Arduino IDE - see a guide on installing it here - https://learn.sparkfun.com/tutorials/installing-arduino-ide , and possibly also install drivers for your Arduino - the Redboard Qwiic drivers are here - https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers
 
+There are a number of variants depending on how you want to use the timer.
+
+*     Standard alone version using an analog button keypad
+*     Standard alone version using a digital button keypad
+*     Wireless version using a nrf24l01 chipset
+*     Wireless version using a micro:bit for wireless comms
+
+These are in the subfolders
+
+*     45SecondTimer-StandaloneAnalog
+*     45SecondTimer-StandaloneDigital
+*     ReceiverWithNRF24L01
+*     ReceiverWithMicrobit
+
+Corresponding circuit diagrams are now in the subfolders.
+
+For the wireless versions - you'll either need a second Arduino with a nrf24l01 chip, or one or more micro:bits running my 'wearable' timer software
+
 The parts used are:
 * 2 x 7-Segment Display - 6" (Red) (COM-08530) ( https://coolcomponents.co.uk/products/7-segment-display-6-5-red?_pos=5&_sid=1bd4184d7&_ss=r )
 * 2 x SparkFun Large Digit Driver (WIG-13279)  ( https://coolcomponents.co.uk/products/sparkfun-large-digit-driver?_pos=1&_sid=1b855da1f&_ss=r )
