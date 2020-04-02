@@ -8,6 +8,7 @@ The parts used are:
 * 1 Microbit ( https://coolcomponents.co.uk/collections/micro-bit/products/bbc-micro-bit-official-board-only )
 * 1 (or more) Microbit watch kits (https://coolcomponents.co.uk/products/micro-bit-watch-kit?_pos=1&_sid=1c3042b49&_ss=r )
 * 2 CR2025 batteries for each of the Microbit watch kits (e.g. https://www.amazon.co.uk/Duracell-Specialty-2025-designed-wearables/dp/B003UP1OAM/ref=sr_1_3?dchild=1&keywords=cr2025&qid=1585847507&sr=8-3 )
+* 1 Microbit Edge Connector for the Microbit plugged into the receiver (e.g. https://coolcomponents.co.uk/products/edge-connector-breakout-board-for-bbc-micro-bit-pre-built?_pos=3&_sid=8f50acdd6&_ss=r )
 
 Depending on how it will be powered
 
@@ -24,4 +25,4 @@ Plus worth having a digital multimeter to hand, a soldering kit, insulation tape
 
 You'll also need various jumper wires to connect the large digits drivers together and to the Arduino, and also the keyboard to the Arduino, e.g. 6 short (e.g. 10cm) female to female for the 2 driver connections, but 6 longer (e.g. 20cm or more) x male to female for the Arduino to driver connection, and 3 x longer male to female for the keypad to Arduino. A USB micro cable to upload the software to the Arduino.
 
-I've now updated my 'Wearable' micro:bit version of the timer, so that it can be used to stop/start the timer via the micro:bit radio, using the micro:bit plugged into the receiver. 
+I've now updated my 'Wearable' micro:bit version of the timer, so that it can be used to stop/start the timer via the micro:bit radio, using the micro:bit plugged into the receiver.  See my 'Wearable' project for the source code to load onto all of the microbits.  ( Project here - https://github.com/arks71/45SecondTimer-Wearable  , source here - https://github.com/arks71/45SecondTimer-Wearable/blob/master/microbit-Roller-Hockey-45-second-timer-with-serial.ts )
